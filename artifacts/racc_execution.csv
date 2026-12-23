@@ -1,0 +1,101 @@
+period,days,fill,holding_days,lam,policy,alpha,exposure,turnover,sharpe,max_drawdown,total_return
+2024-01 to 2026-06,599,close,1,0.5,ungated,,1.0,0.1423,0.48,-0.239,0.17
+2024-01 to 2026-06,599,next open,1,0.5,ungated,,1.0,0.1423,0.53,-0.213,0.197
+2024-01 to 2026-06,599,next close,1,0.5,ungated,,1.0,0.1423,0.01,-0.235,-0.027
+2024-01 to 2026-06,599,close,5,0.5,ungated,,0.89,0.058,0.1,-0.218,0.009
+2024-01 to 2026-06,599,next open,5,0.5,ungated,,0.89,0.058,-0.03,-0.24,-0.034
+2024-01 to 2026-06,599,close,1,0.5,online threshold,0.3,0.329,0.1394,0.25,-0.125,0.037
+2024-01 to 2026-06,599,next open,1,0.5,online threshold,0.3,0.329,0.1394,0.18,-0.13,0.024
+2024-01 to 2026-06,599,next close,1,0.5,online threshold,0.3,0.329,0.1394,-0.14,-0.103,-0.029
+2024-01 to 2026-06,599,close,5,0.5,online threshold,0.3,0.306,0.0743,-0.29,-0.132,-0.049
+2024-01 to 2026-06,599,next open,5,0.5,online threshold,0.3,0.306,0.0743,-0.52,-0.154,-0.082
+2024-01 to 2026-06,599,close,1,0.5,online size,0.3,0.346,0.052,0.56,-0.084,0.067
+2024-01 to 2026-06,599,next open,1,0.5,online size,0.3,0.346,0.052,0.6,-0.075,0.072
+2024-01 to 2026-06,599,next close,1,0.5,online size,0.3,0.346,0.052,0.11,-0.074,0.01
+2024-01 to 2026-06,599,close,5,0.5,online size,0.3,0.311,0.0241,0.19,-0.072,0.018
+2024-01 to 2026-06,599,next open,5,0.5,online size,0.3,0.311,0.0241,0.08,-0.079,0.006
+2024-01 to 2026-06,599,close,1,0.5,online threshold,0.45,0.49,0.1398,-0.67,-0.239,-0.144
+2024-01 to 2026-06,599,next open,1,0.5,online threshold,0.45,0.49,0.1398,-0.77,-0.253,-0.158
+2024-01 to 2026-06,599,next close,1,0.5,online threshold,0.45,0.49,0.1398,-0.56,-0.238,-0.128
+2024-01 to 2026-06,599,close,5,0.5,online threshold,0.45,0.454,0.0831,-0.64,-0.228,-0.132
+2024-01 to 2026-06,599,next open,5,0.5,online threshold,0.45,0.454,0.0831,-0.69,-0.228,-0.141
+2024-01 to 2026-06,599,close,1,0.5,online size,0.45,0.519,0.078,0.56,-0.124,0.1
+2024-01 to 2026-06,599,next open,1,0.5,online size,0.45,0.519,0.078,0.6,-0.111,0.107
+2024-01 to 2026-06,599,next close,1,0.5,online size,0.45,0.519,0.078,0.11,-0.109,0.013
+2024-01 to 2026-06,599,close,5,0.5,online size,0.45,0.466,0.0362,0.19,-0.106,0.026
+2024-01 to 2026-06,599,next open,5,0.5,online size,0.45,0.466,0.0362,0.07,-0.117,0.007
+2024-01 to 2026-06,599,close,1,1.0,ungated,,1.0,0.1941,-1.02,-0.367,-0.344
+2024-01 to 2026-06,599,next open,1,1.0,ungated,,1.0,0.1941,-1.08,-0.398,-0.361
+2024-01 to 2026-06,599,next close,1,1.0,ungated,,1.0,0.1941,-1.34,-0.433,-0.395
+2024-01 to 2026-06,599,close,5,1.0,ungated,,0.873,0.0498,-1.38,-0.414,-0.388
+2024-01 to 2026-06,599,next open,5,1.0,ungated,,0.873,0.0498,-1.43,-0.43,-0.401
+2024-01 to 2026-06,599,close,1,1.0,online threshold,0.3,0.355,0.169,-1.14,-0.302,-0.236
+2024-01 to 2026-06,599,next open,1,1.0,online threshold,0.3,0.355,0.169,-1.03,-0.282,-0.202
+2024-01 to 2026-06,599,next close,1,1.0,online threshold,0.3,0.355,0.169,-0.86,-0.263,-0.174
+2024-01 to 2026-06,599,close,5,1.0,online threshold,0.3,0.331,0.0708,-0.75,-0.203,-0.138
+2024-01 to 2026-06,599,next open,5,1.0,online threshold,0.3,0.331,0.0708,-0.69,-0.196,-0.125
+2024-01 to 2026-06,599,close,1,1.0,online size,0.3,0.321,0.0757,-0.74,-0.129,-0.103
+2024-01 to 2026-06,599,next open,1,1.0,online size,0.3,0.321,0.0757,-0.83,-0.135,-0.117
+2024-01 to 2026-06,599,next close,1,1.0,online size,0.3,0.321,0.0757,-1.14,-0.157,-0.139
+2024-01 to 2026-06,599,close,5,1.0,online size,0.3,0.277,0.0236,-1.23,-0.153,-0.141
+2024-01 to 2026-06,599,next open,5,1.0,online size,0.3,0.277,0.0236,-1.27,-0.163,-0.15
+2024-01 to 2026-06,599,close,1,1.0,online threshold,0.45,0.468,0.1866,-0.65,-0.224,-0.179
+2024-01 to 2026-06,599,next open,1,1.0,online threshold,0.45,0.468,0.1866,-0.62,-0.234,-0.176
+2024-01 to 2026-06,599,next close,1,1.0,online threshold,0.45,0.468,0.1866,-0.62,-0.233,-0.164
+2024-01 to 2026-06,599,close,5,1.0,online threshold,0.45,0.414,0.0847,-1.01,-0.262,-0.228
+2024-01 to 2026-06,599,next open,5,1.0,online threshold,0.45,0.414,0.0847,-1.03,-0.266,-0.23
+2024-01 to 2026-06,599,close,1,1.0,online size,0.45,0.481,0.1136,-0.73,-0.187,-0.153
+2024-01 to 2026-06,599,next open,1,1.0,online size,0.45,0.481,0.1136,-0.83,-0.198,-0.173
+2024-01 to 2026-06,599,next close,1,1.0,online size,0.45,0.481,0.1136,-1.13,-0.228,-0.202
+2024-01 to 2026-06,599,close,5,1.0,online size,0.45,0.415,0.0354,-1.23,-0.222,-0.205
+2024-01 to 2026-06,599,next open,5,1.0,online size,0.45,0.415,0.0354,-1.27,-0.236,-0.217
+after the sample,135,close,1,0.5,ungated,,1.0,0.0519,0.16,-0.091,0.007
+after the sample,135,next open,1,0.5,ungated,,1.0,0.0519,0.1,-0.083,0.002
+after the sample,135,next close,1,0.5,ungated,,1.0,0.0519,0.07,-0.091,-0.001
+after the sample,135,close,5,0.5,ungated,,0.944,0.0326,-0.04,-0.092,-0.011
+after the sample,135,next open,5,0.5,ungated,,0.944,0.0326,-0.19,-0.085,-0.02
+after the sample,135,close,1,0.5,online threshold,0.3,0.379,0.0944,-0.91,-0.042,-0.036
+after the sample,135,next open,1,0.5,online threshold,0.3,0.379,0.0944,-0.87,-0.041,-0.033
+after the sample,135,next close,1,0.5,online threshold,0.3,0.379,0.0944,-1.57,-0.074,-0.065
+after the sample,135,close,5,0.5,online threshold,0.3,0.373,0.0767,-1.31,-0.089,-0.056
+after the sample,135,next open,5,0.5,online threshold,0.3,0.373,0.0767,-1.01,-0.065,-0.042
+after the sample,135,close,1,0.5,online size,0.3,0.409,0.0317,0.09,-0.036,0.002
+after the sample,135,next open,1,0.5,online size,0.3,0.409,0.0317,0.1,-0.033,0.002
+after the sample,135,next close,1,0.5,online size,0.3,0.409,0.0317,0.01,-0.038,-0.001
+after the sample,135,close,5,0.5,online size,0.3,0.386,0.0198,0.01,-0.039,-0.001
+after the sample,135,next open,5,0.5,online size,0.3,0.386,0.0198,-0.07,-0.032,-0.003
+after the sample,135,close,1,0.5,online threshold,0.45,0.64,0.0963,-1.02,-0.101,-0.074
+after the sample,135,next open,1,0.5,online threshold,0.45,0.64,0.0963,-1.05,-0.081,-0.061
+after the sample,135,next close,1,0.5,online threshold,0.45,0.64,0.0963,0.18,-0.072,0.008
+after the sample,135,close,5,0.5,online threshold,0.45,0.616,0.0726,-0.16,-0.058,-0.013
+after the sample,135,next open,5,0.5,online threshold,0.45,0.616,0.0726,-0.34,-0.058,-0.021
+after the sample,135,close,1,0.5,online size,0.45,0.613,0.0475,0.09,-0.054,0.002
+after the sample,135,next open,1,0.5,online size,0.45,0.613,0.0475,0.1,-0.049,0.003
+after the sample,135,next close,1,0.5,online size,0.45,0.613,0.0475,0.01,-0.057,-0.002
+after the sample,135,close,5,0.5,online size,0.45,0.58,0.0297,0.01,-0.058,-0.002
+after the sample,135,next open,5,0.5,online size,0.45,0.58,0.0297,-0.07,-0.048,-0.005
+after the sample,135,close,1,1.0,ungated,,1.0,0.0074,0.56,-0.107,0.05
+after the sample,135,next open,1,1.0,ungated,,1.0,0.0074,0.67,-0.107,0.055
+after the sample,135,next close,1,1.0,ungated,,1.0,0.0074,0.45,-0.107,0.037
+after the sample,135,close,5,1.0,ungated,,0.985,0.0074,0.39,-0.107,0.031
+after the sample,135,next open,5,1.0,ungated,,0.985,0.0074,0.52,-0.107,0.04
+after the sample,135,close,1,1.0,online threshold,0.3,0.377,0.0759,0.01,-0.093,-0.005
+after the sample,135,next open,1,1.0,online threshold,0.3,0.377,0.0759,0.16,-0.086,0.007
+after the sample,135,next close,1,1.0,online threshold,0.3,0.377,0.0759,-0.39,-0.106,-0.035
+after the sample,135,close,5,1.0,online threshold,0.3,0.377,0.0648,0.14,-0.092,0.005
+after the sample,135,next open,5,1.0,online threshold,0.3,0.377,0.0648,0.3,-0.081,0.014
+after the sample,135,close,1,1.0,online size,0.3,0.361,0.0114,0.29,-0.042,0.01
+after the sample,135,next open,1,1.0,online size,0.3,0.361,0.0114,0.42,-0.042,0.014
+after the sample,135,next close,1,1.0,online size,0.3,0.361,0.0114,0.26,-0.041,0.009
+after the sample,135,close,5,1.0,online size,0.3,0.355,0.0088,0.28,-0.041,0.01
+after the sample,135,next open,5,1.0,online size,0.3,0.355,0.0088,0.44,-0.04,0.014
+after the sample,135,close,1,1.0,online threshold,0.45,0.583,0.1148,0.21,-0.137,0.012
+after the sample,135,next open,1,1.0,online threshold,0.45,0.583,0.1148,0.26,-0.138,0.014
+after the sample,135,next close,1,1.0,online threshold,0.45,0.583,0.1148,-0.17,-0.127,-0.02
+after the sample,135,close,5,1.0,online threshold,0.45,0.58,0.0759,0.16,-0.112,0.006
+after the sample,135,next open,5,1.0,online threshold,0.45,0.58,0.0759,0.32,-0.112,0.018
+after the sample,135,close,1,1.0,online size,0.45,0.542,0.0171,0.29,-0.063,0.014
+after the sample,135,next open,1,1.0,online size,0.45,0.542,0.0171,0.42,-0.062,0.02
+after the sample,135,next close,1,1.0,online size,0.45,0.542,0.0171,0.26,-0.062,0.012
+after the sample,135,close,5,1.0,online size,0.45,0.532,0.0132,0.28,-0.061,0.014
+after the sample,135,next open,5,1.0,online size,0.45,0.532,0.0132,0.44,-0.06,0.02

@@ -1,0 +1,177 @@
+loss,symbol,model,in_mcs
+squared error,AAPL,GARCH,True
+squared error,AAPL,GJR,True
+squared error,AAPL,HAR,True
+squared error,AAPL,HAR_RG,True
+squared error,AAPL,ECON,True
+squared error,AAPL,ET,False
+squared error,AAPL,H_GARCH,True
+squared error,AAPL,H_GJR,True
+squared error,AAPL,H_HAR_RG,True
+squared error,AAPL,H_ECON,True
+squared error,AAPL,ET_TUNED,True
+squared error,GLD,GARCH,True
+squared error,GLD,GJR,True
+squared error,GLD,HAR,True
+squared error,GLD,HAR_RG,True
+squared error,GLD,ECON,True
+squared error,GLD,ET,True
+squared error,GLD,H_GARCH,True
+squared error,GLD,H_GJR,True
+squared error,GLD,H_HAR_RG,True
+squared error,GLD,H_ECON,True
+squared error,GLD,ET_TUNED,True
+squared error,MSFT,GARCH,False
+squared error,MSFT,GJR,True
+squared error,MSFT,HAR,False
+squared error,MSFT,HAR_RG,True
+squared error,MSFT,ECON,True
+squared error,MSFT,ET,False
+squared error,MSFT,H_GARCH,False
+squared error,MSFT,H_GJR,True
+squared error,MSFT,H_HAR_RG,True
+squared error,MSFT,H_ECON,True
+squared error,MSFT,ET_TUNED,True
+squared error,TSLA,GARCH,True
+squared error,TSLA,GJR,False
+squared error,TSLA,HAR,False
+squared error,TSLA,HAR_RG,True
+squared error,TSLA,ECON,True
+squared error,TSLA,ET,False
+squared error,TSLA,H_GARCH,True
+squared error,TSLA,H_GJR,True
+squared error,TSLA,H_HAR_RG,True
+squared error,TSLA,H_ECON,True
+squared error,TSLA,ET_TUNED,False
+squared error,^DJI,GARCH,False
+squared error,^DJI,GJR,True
+squared error,^DJI,HAR,False
+squared error,^DJI,HAR_RG,True
+squared error,^DJI,ECON,True
+squared error,^DJI,ET,False
+squared error,^DJI,H_GARCH,False
+squared error,^DJI,H_GJR,True
+squared error,^DJI,H_HAR_RG,True
+squared error,^DJI,H_ECON,True
+squared error,^DJI,ET_TUNED,False
+squared error,^GSPC,GARCH,False
+squared error,^GSPC,GJR,True
+squared error,^GSPC,HAR,False
+squared error,^GSPC,HAR_RG,False
+squared error,^GSPC,ECON,True
+squared error,^GSPC,ET,False
+squared error,^GSPC,H_GARCH,False
+squared error,^GSPC,H_GJR,True
+squared error,^GSPC,H_HAR_RG,False
+squared error,^GSPC,H_ECON,True
+squared error,^GSPC,ET_TUNED,True
+squared error,^IXIC,GARCH,False
+squared error,^IXIC,GJR,True
+squared error,^IXIC,HAR,False
+squared error,^IXIC,HAR_RG,True
+squared error,^IXIC,ECON,True
+squared error,^IXIC,ET,False
+squared error,^IXIC,H_GARCH,True
+squared error,^IXIC,H_GJR,True
+squared error,^IXIC,H_HAR_RG,True
+squared error,^IXIC,H_ECON,True
+squared error,^IXIC,ET_TUNED,True
+squared error,^RUT,GARCH,False
+squared error,^RUT,GJR,True
+squared error,^RUT,HAR,False
+squared error,^RUT,HAR_RG,False
+squared error,^RUT,ECON,True
+squared error,^RUT,ET,True
+squared error,^RUT,H_GARCH,True
+squared error,^RUT,H_GJR,True
+squared error,^RUT,H_HAR_RG,False
+squared error,^RUT,H_ECON,True
+squared error,^RUT,ET_TUNED,True
+QLIKE,AAPL,GARCH,False
+QLIKE,AAPL,GJR,False
+QLIKE,AAPL,HAR,False
+QLIKE,AAPL,HAR_RG,True
+QLIKE,AAPL,ECON,False
+QLIKE,AAPL,ET,False
+QLIKE,AAPL,H_GARCH,False
+QLIKE,AAPL,H_GJR,True
+QLIKE,AAPL,H_HAR_RG,True
+QLIKE,AAPL,H_ECON,True
+QLIKE,AAPL,ET_TUNED,True
+QLIKE,GLD,GARCH,True
+QLIKE,GLD,GJR,True
+QLIKE,GLD,HAR,False
+QLIKE,GLD,HAR_RG,True
+QLIKE,GLD,ECON,True
+QLIKE,GLD,ET,True
+QLIKE,GLD,H_GARCH,True
+QLIKE,GLD,H_GJR,True
+QLIKE,GLD,H_HAR_RG,True
+QLIKE,GLD,H_ECON,True
+QLIKE,GLD,ET_TUNED,True
+QLIKE,MSFT,GARCH,False
+QLIKE,MSFT,GJR,False
+QLIKE,MSFT,HAR,False
+QLIKE,MSFT,HAR_RG,False
+QLIKE,MSFT,ECON,False
+QLIKE,MSFT,ET,False
+QLIKE,MSFT,H_GARCH,False
+QLIKE,MSFT,H_GJR,False
+QLIKE,MSFT,H_HAR_RG,True
+QLIKE,MSFT,H_ECON,True
+QLIKE,MSFT,ET_TUNED,True
+QLIKE,TSLA,GARCH,False
+QLIKE,TSLA,GJR,False
+QLIKE,TSLA,HAR,False
+QLIKE,TSLA,HAR_RG,False
+QLIKE,TSLA,ECON,False
+QLIKE,TSLA,ET,True
+QLIKE,TSLA,H_GARCH,True
+QLIKE,TSLA,H_GJR,True
+QLIKE,TSLA,H_HAR_RG,True
+QLIKE,TSLA,H_ECON,True
+QLIKE,TSLA,ET_TUNED,True
+QLIKE,^DJI,GARCH,False
+QLIKE,^DJI,GJR,False
+QLIKE,^DJI,HAR,False
+QLIKE,^DJI,HAR_RG,False
+QLIKE,^DJI,ECON,True
+QLIKE,^DJI,ET,False
+QLIKE,^DJI,H_GARCH,False
+QLIKE,^DJI,H_GJR,False
+QLIKE,^DJI,H_HAR_RG,True
+QLIKE,^DJI,H_ECON,True
+QLIKE,^DJI,ET_TUNED,True
+QLIKE,^GSPC,GARCH,False
+QLIKE,^GSPC,GJR,False
+QLIKE,^GSPC,HAR,False
+QLIKE,^GSPC,HAR_RG,False
+QLIKE,^GSPC,ECON,True
+QLIKE,^GSPC,ET,False
+QLIKE,^GSPC,H_GARCH,False
+QLIKE,^GSPC,H_GJR,False
+QLIKE,^GSPC,H_HAR_RG,True
+QLIKE,^GSPC,H_ECON,True
+QLIKE,^GSPC,ET_TUNED,True
+QLIKE,^IXIC,GARCH,False
+QLIKE,^IXIC,GJR,True
+QLIKE,^IXIC,HAR,False
+QLIKE,^IXIC,HAR_RG,True
+QLIKE,^IXIC,ECON,True
+QLIKE,^IXIC,ET,True
+QLIKE,^IXIC,H_GARCH,True
+QLIKE,^IXIC,H_GJR,True
+QLIKE,^IXIC,H_HAR_RG,True
+QLIKE,^IXIC,H_ECON,True
+QLIKE,^IXIC,ET_TUNED,True
+QLIKE,^RUT,GARCH,False
+QLIKE,^RUT,GJR,False
+QLIKE,^RUT,HAR,False
+QLIKE,^RUT,HAR_RG,True
+QLIKE,^RUT,ECON,True
+QLIKE,^RUT,ET,True
+QLIKE,^RUT,H_GARCH,True
+QLIKE,^RUT,H_GJR,False
+QLIKE,^RUT,H_HAR_RG,True
+QLIKE,^RUT,H_ECON,True
+QLIKE,^RUT,ET_TUNED,True

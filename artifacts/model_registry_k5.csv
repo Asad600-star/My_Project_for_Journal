@@ -1,0 +1,21 @@
+task,horizon_days,symbol,model,metric_name,metric_value,selection_note,saved_at_utc
+direction,5,AAPL,LOGREG,auc_mean,0.5483040025424246,max auc_mean on walk-forward test,2026-10-19T05:18:51.363818+00:00
+direction,5,GLD,RF,auc_mean,0.5731248863872935,max auc_mean on walk-forward test,2026-10-19T05:18:51.363818+00:00
+direction,5,MSFT,GRU,auc_mean,0.5546894754628575,max auc_mean on walk-forward test,2026-10-19T05:18:51.363818+00:00
+direction,5,TSLA,LOGREG,auc_mean,0.5771263468279706,max auc_mean on walk-forward test,2026-10-19T05:18:51.363818+00:00
+direction,5,^DJI,GRU,auc_mean,0.5800061347246218,max auc_mean on walk-forward test,2026-10-19T05:18:51.363818+00:00
+direction,5,^GSPC,LOGREG,auc_mean,0.5291080939856053,max auc_mean on walk-forward test,2026-10-19T05:18:51.363818+00:00
+direction,5,^IXIC,HYBRID_VOTING,auc_mean,0.5595349594320042,max auc_mean on walk-forward test,2026-10-19T05:18:51.363818+00:00
+direction,5,^RUT,LSTM,auc_mean,0.5593613011957473,max auc_mean on walk-forward test,2026-10-19T05:18:51.363818+00:00
+return,5,AAPL,EXTRATREES,rmse_mean,0.0396632147077876,min rmse_mean on walk-forward test,2026-04-05T15:44:17.762783+00:00
+return,5,TSLA,EXTRATREES,rmse_mean,0.0873534731733499,min rmse_mean on walk-forward test,2026-04-05T15:44:17.762783+00:00
+return,5,^GSPC,EXTRATREES,rmse_mean,0.0238639389663883,min rmse_mean on walk-forward test,2026-04-05T15:44:17.762783+00:00
+return,5,^IXIC,EXTRATREES,rmse_mean,0.0304354189219344,min rmse_mean on walk-forward test,2026-04-05T15:44:17.762783+00:00
+volatility,5,AAPL,ECON,rmse_mean,0.00671214936708465,min rmse_mean on walk-forward test,2026-10-19T06:01:20.588967+00:00
+volatility,5,GLD,HYBRID_ECON_ET,rmse_mean,0.004030678953947813,min rmse_mean on walk-forward test,2026-10-19T06:01:20.588967+00:00
+volatility,5,MSFT,HAR_RG,rmse_mean,0.006377472358827218,min rmse_mean on walk-forward test,2026-10-19T06:01:20.588967+00:00
+volatility,5,TSLA,HYBRID_ECON_ET,rmse_mean,0.01406433890518048,min rmse_mean on walk-forward test,2026-10-19T06:01:20.588967+00:00
+volatility,5,^DJI,HYBRID_ECON_ET,rmse_mean,0.0034643429021033274,min rmse_mean on walk-forward test,2026-10-19T06:01:20.588967+00:00
+volatility,5,^GSPC,ECON,rmse_mean,0.003861403336233114,min rmse_mean on walk-forward test,2026-10-19T06:01:20.588967+00:00
+volatility,5,^IXIC,GJR_GARCH,rmse_mean,0.004838272326855059,min rmse_mean on walk-forward test,2026-10-19T06:01:20.588967+00:00
+volatility,5,^RUT,ECON,rmse_mean,0.004802054230583018,min rmse_mean on walk-forward test,2026-10-19T06:01:20.588967+00:00

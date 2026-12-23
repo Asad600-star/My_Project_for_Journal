@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the following."
+title: "Risk-aware conformal control in an auditable production-rule expert system for stock direction and volatility forecasting"
+authors:
+  - family-names: "Ikromov"
+    given-names: "Asadbek"
+    orcid: "https://orcid.org/0009-0005-7545-9590"
+    affiliation: "Tashkent International University of Education"
+date-released: 2026-06-01
+version: "1.0.0"
+license: MIT
+keywords:
+  - hybrid ensemble
+  - production rules
+  - volatility forecasting
+  - explainable AI
+  - SHAP
+  - walk-forward validation
+  - conformal risk control

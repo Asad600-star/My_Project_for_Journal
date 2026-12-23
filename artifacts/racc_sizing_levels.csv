@@ -1,0 +1,193 @@
+scenario,form,alpha,exposure,risk,excess
+Reference 2024-2026 (Table 13),"threshold, static",0.05,0.0154,0.0076,-0.0424
+Reference 2024-2026 (Table 13),"threshold, online",0.05,0.0692,0.0536,0.0036
+Reference 2024-2026 (Table 13),"size, static",0.05,0.05,0.0477,-0.0023
+Reference 2024-2026 (Table 13),"size, online",0.05,0.0533,0.0505,0.0005
+Reference 2024-2026 (Table 13),"threshold, static",0.1,0.0221,0.0129,-0.0871
+Reference 2024-2026 (Table 13),"threshold, online",0.1,0.1065,0.109,0.009
+Reference 2024-2026 (Table 13),"size, static",0.1,0.104,0.0991,-0.0009
+Reference 2024-2026 (Table 13),"size, online",0.1,0.1068,0.1011,0.0011
+Reference 2024-2026 (Table 13),"threshold, static",0.15,0.0221,0.0129,-0.1371
+Reference 2024-2026 (Table 13),"threshold, online",0.15,0.1751,0.1523,0.0023
+Reference 2024-2026 (Table 13),"size, static",0.15,0.158,0.1506,0.0006
+Reference 2024-2026 (Table 13),"size, online",0.15,0.1603,0.1517,0.0017
+Reference 2024-2026 (Table 13),"threshold, static",0.2,0.0653,0.0376,-0.1624
+Reference 2024-2026 (Table 13),"threshold, online",0.2,0.2196,0.201,0.001
+Reference 2024-2026 (Table 13),"size, static",0.2,0.212,0.202,0.002
+Reference 2024-2026 (Table 13),"size, online",0.2,0.2138,0.2024,0.0024
+Reference 2024-2026 (Table 13),"threshold, static",0.25,0.0653,0.0376,-0.2124
+Reference 2024-2026 (Table 13),"threshold, online",0.25,0.2779,0.2489,-0.0011
+Reference 2024-2026 (Table 13),"size, static",0.25,0.266,0.2535,0.0035
+Reference 2024-2026 (Table 13),"size, online",0.25,0.2673,0.253,0.003
+Reference 2024-2026 (Table 13),"threshold, static",0.3,0.0653,0.0376,-0.2624
+Reference 2024-2026 (Table 13),"threshold, online",0.3,0.3549,0.2989,-0.0011
+Reference 2024-2026 (Table 13),"size, static",0.3,0.32,0.305,0.005
+Reference 2024-2026 (Table 13),"size, online",0.3,0.3208,0.3036,0.0036
+Reference 2024-2026 (Table 13),"threshold, static",0.35,0.5961,0.5655,0.2155
+Reference 2024-2026 (Table 13),"threshold, online",0.35,0.4074,0.3517,0.0017
+Reference 2024-2026 (Table 13),"size, static",0.35,0.374,0.3564,0.0064
+Reference 2024-2026 (Table 13),"size, online",0.35,0.3743,0.3542,0.0042
+Reference 2024-2026 (Table 13),"threshold, static",0.4,0.5961,0.5655,0.1655
+Reference 2024-2026 (Table 13),"threshold, online",0.4,0.4299,0.3997,-0.0003
+Reference 2024-2026 (Table 13),"size, static",0.4,0.428,0.4079,0.0079
+Reference 2024-2026 (Table 13),"size, online",0.4,0.4278,0.4049,0.0049
+Reference 2024-2026 (Table 13),"threshold, static",0.45,0.5961,0.5655,0.1155
+Reference 2024-2026 (Table 13),"threshold, online",0.45,0.4675,0.4474,-0.0026
+Reference 2024-2026 (Table 13),"size, static",0.45,0.482,0.4594,0.0094
+Reference 2024-2026 (Table 13),"size, online",0.45,0.4811,0.455,0.005
+Reference 2024-2026 (Table 13),"threshold, static",0.5,0.5961,0.5655,0.0655
+Reference 2024-2026 (Table 13),"threshold, online",0.5,0.5204,0.502,0.002
+Reference 2024-2026 (Table 13),"size, static",0.5,0.536,0.5108,0.0108
+Reference 2024-2026 (Table 13),"size, online",0.5,0.5325,0.5018,0.0018
+Reference 2024-2026 (Table 13),"threshold, static",0.55,0.6908,0.638,0.088
+Reference 2024-2026 (Table 13),"threshold, online",0.55,0.5928,0.5591,0.0091
+Reference 2024-2026 (Table 13),"size, static",0.55,0.59,0.5623,0.0123
+Reference 2024-2026 (Table 13),"size, online",0.55,0.5832,0.5485,-0.0015
+Reference 2024-2026 (Table 13),"threshold, static",0.6,0.6908,0.638,0.038
+Reference 2024-2026 (Table 13),"threshold, online",0.6,0.653,0.607,0.007
+Reference 2024-2026 (Table 13),"size, static",0.6,0.644,0.6138,0.0138
+Reference 2024-2026 (Table 13),"size, online",0.6,0.6332,0.5949,-0.0051
+Reference 2024-2026 (Table 13),"threshold, static",0.65,0.6908,0.638,-0.012
+Reference 2024-2026 (Table 13),"threshold, online",0.65,0.6958,0.6468,-0.0032
+Reference 2024-2026 (Table 13),"size, static",0.65,0.698,0.6652,0.0152
+Reference 2024-2026 (Table 13),"size, online",0.65,0.68,0.6387,-0.0113
+Reference 2024-2026 (Table 13),"threshold, static",0.7,0.6908,0.638,-0.062
+Reference 2024-2026 (Table 13),"threshold, online",0.7,0.7467,0.7012,0.0012
+Reference 2024-2026 (Table 13),"size, static",0.7,0.752,0.7167,0.0167
+Reference 2024-2026 (Table 13),"size, online",0.7,0.7262,0.6823,-0.0177
+Reference 2024-2026 (Table 13),"threshold, static",0.75,0.6908,0.638,-0.112
+Reference 2024-2026 (Table 13),"threshold, online",0.75,0.7888,0.7486,-0.0014
+Reference 2024-2026 (Table 13),"size, static",0.75,0.806,0.7681,0.0181
+Reference 2024-2026 (Table 13),"size, online",0.75,0.7696,0.7236,-0.0264
+Reference 2024-2026 (Table 13),"threshold, static",0.8,0.6908,0.638,-0.162
+Reference 2024-2026 (Table 13),"threshold, online",0.8,0.8451,0.7972,-0.0028
+Reference 2024-2026 (Table 13),"size, static",0.8,0.86,0.8196,0.0196
+Reference 2024-2026 (Table 13),"size, online",0.8,0.804,0.758,-0.042
+COVID crash 2020,"threshold, static",0.05,0.8438,0.5322,0.4822
+COVID crash 2020,"threshold, online",0.05,0.0817,0.0831,0.0331
+COVID crash 2020,"size, static",0.05,0.089,0.0637,0.0137
+COVID crash 2020,"size, online",0.05,0.0691,0.0468,-0.0032
+COVID crash 2020,"threshold, static",0.1,0.869,0.5467,0.4467
+COVID crash 2020,"threshold, online",0.1,0.22,0.1513,0.0513
+COVID crash 2020,"size, static",0.1,0.183,0.1309,0.0309
+COVID crash 2020,"size, online",0.1,0.1389,0.0945,-0.0055
+COVID crash 2020,"threshold, static",0.15,0.869,0.5467,0.3967
+COVID crash 2020,"threshold, online",0.15,0.268,0.1886,0.0386
+COVID crash 2020,"size, static",0.15,0.278,0.1989,0.0489
+COVID crash 2020,"size, online",0.15,0.2089,0.1425,-0.0075
+COVID crash 2020,"threshold, static",0.2,0.869,0.5467,0.3467
+COVID crash 2020,"threshold, online",0.2,0.4147,0.2289,0.0289
+COVID crash 2020,"size, static",0.2,0.373,0.2668,0.0668
+COVID crash 2020,"size, online",0.2,0.2789,0.1904,-0.0096
+COVID crash 2020,"threshold, static",0.25,0.9135,0.5878,0.3378
+COVID crash 2020,"threshold, online",0.25,0.4736,0.2891,0.0391
+COVID crash 2020,"size, static",0.25,0.468,0.3348,0.0848
+COVID crash 2020,"size, online",0.25,0.349,0.2384,-0.0116
+COVID crash 2020,"threshold, static",0.3,0.9135,0.5878,0.2878
+COVID crash 2020,"threshold, online",0.3,0.5757,0.3419,0.0419
+COVID crash 2020,"size, static",0.3,0.562,0.402,0.102
+COVID crash 2020,"size, online",0.3,0.4188,0.2861,-0.0139
+COVID crash 2020,"threshold, static",0.35,0.9135,0.5878,0.2378
+COVID crash 2020,"threshold, online",0.35,0.6214,0.3742,0.0242
+COVID crash 2020,"size, static",0.35,0.657,0.47,0.12
+COVID crash 2020,"size, online",0.35,0.4888,0.334,-0.016
+COVID crash 2020,"threshold, static",0.4,0.9135,0.5878,0.1878
+COVID crash 2020,"threshold, online",0.4,0.72,0.4123,0.0123
+COVID crash 2020,"size, static",0.4,0.752,0.5379,0.1379
+COVID crash 2020,"size, online",0.4,0.5588,0.382,-0.018
+COVID crash 2020,"threshold, static",0.45,0.9135,0.5878,0.1378
+COVID crash 2020,"threshold, online",0.45,0.7632,0.4136,-0.0364
+COVID crash 2020,"size, static",0.45,0.847,0.6059,0.1559
+COVID crash 2020,"size, online",0.45,0.6289,0.4299,-0.0201
+COVID crash 2020,"threshold, static",0.5,0.9832,0.7081,0.2081
+COVID crash 2020,"threshold, online",0.5,0.8486,0.4525,-0.0475
+COVID crash 2020,"size, static",0.5,0.942,0.6738,0.1738
+COVID crash 2020,"size, online",0.5,0.6772,0.4543,-0.0457
+COVID crash 2020,"threshold, static",0.55,1.0,0.7153,0.1653
+COVID crash 2020,"threshold, online",0.55,0.9111,0.4948,-0.0552
+COVID crash 2020,"size, static",0.55,1.0,0.7153,0.1653
+COVID crash 2020,"size, online",0.55,0.7158,0.4709,-0.0791
+COVID crash 2020,"threshold, static",0.6,1.0,0.7153,0.1153
+COVID crash 2020,"threshold, online",0.6,0.9026,0.4829,-0.1171
+COVID crash 2020,"size, static",0.6,1.0,0.7153,0.1153
+COVID crash 2020,"size, online",0.6,0.746,0.4864,-0.1136
+COVID crash 2020,"threshold, static",0.65,1.0,0.7153,0.0653
+COVID crash 2020,"threshold, online",0.65,0.8546,0.5082,-0.1418
+COVID crash 2020,"size, static",0.65,1.0,0.7153,0.0653
+COVID crash 2020,"size, online",0.65,0.772,0.5008,-0.1492
+COVID crash 2020,"threshold, static",0.7,1.0,0.7153,0.0153
+COVID crash 2020,"threshold, online",0.7,0.8642,0.5396,-0.1604
+COVID crash 2020,"size, static",0.7,1.0,0.7153,0.0153
+COVID crash 2020,"size, online",0.7,0.7937,0.514,-0.186
+COVID crash 2020,"threshold, static",0.75,1.0,0.7153,-0.0347
+COVID crash 2020,"threshold, online",0.75,0.7981,0.5932,-0.1568
+COVID crash 2020,"size, static",0.75,1.0,0.7153,-0.0347
+COVID crash 2020,"size, online",0.75,0.811,0.526,-0.224
+COVID crash 2020,"threshold, static",0.8,1.0,0.7153,-0.0847
+COVID crash 2020,"threshold, online",0.8,0.7981,0.6212,-0.1788
+COVID crash 2020,"size, static",0.8,1.0,0.7153,-0.0847
+COVID crash 2020,"size, online",0.8,0.8268,0.5371,-0.2629
+Bear market 2022,"threshold, static",0.05,0.2361,0.2087,0.1587
+Bear market 2022,"threshold, online",0.05,0.0518,0.0635,0.0135
+Bear market 2022,"size, static",0.05,0.072,0.0701,0.0201
+Bear market 2022,"size, online",0.05,0.0506,0.0519,0.0019
+Bear market 2022,"threshold, static",0.1,0.2395,0.2151,0.1151
+Bear market 2022,"threshold, online",0.1,0.1135,0.1091,0.0091
+Bear market 2022,"size, static",0.1,0.149,0.145,0.045
+Bear market 2022,"size, online",0.1,0.1015,0.1043,0.0043
+Bear market 2022,"threshold, static",0.15,0.2679,0.2482,0.0982
+Bear market 2022,"threshold, online",0.15,0.126,0.1595,0.0095
+Bear market 2022,"size, static",0.15,0.225,0.2189,0.0689
+Bear market 2022,"size, online",0.15,0.1523,0.1565,0.0065
+Bear market 2022,"threshold, static",0.2,0.2679,0.2482,0.0482
+Bear market 2022,"threshold, online",0.2,0.1982,0.2087,0.0087
+Bear market 2022,"size, static",0.2,0.302,0.2938,0.0938
+Bear market 2022,"size, online",0.2,0.2032,0.2089,0.0089
+Bear market 2022,"threshold, static",0.25,0.3601,0.342,0.092
+Bear market 2022,"threshold, online",0.25,0.2042,0.2559,0.0059
+Bear market 2022,"size, static",0.25,0.379,0.3688,0.1188
+Bear market 2022,"size, online",0.25,0.254,0.2612,0.0112
+Bear market 2022,"threshold, static",0.3,0.4208,0.4038,0.1038
+Bear market 2022,"threshold, online",0.3,0.254,0.3057,0.0057
+Bear market 2022,"size, static",0.3,0.456,0.4437,0.1437
+Bear market 2022,"size, online",0.3,0.3049,0.3135,0.0135
+Bear market 2022,"threshold, static",0.35,0.4875,0.4514,0.1014
+Bear market 2022,"threshold, online",0.35,0.2883,0.3643,0.0143
+Bear market 2022,"size, static",0.35,0.533,0.5186,0.1686
+Bear market 2022,"size, online",0.35,0.3558,0.3659,0.0159
+Bear market 2022,"threshold, static",0.4,0.5453,0.5115,0.1115
+Bear market 2022,"threshold, online",0.4,0.3601,0.4099,0.0099
+Bear market 2022,"size, static",0.4,0.61,0.5935,0.1935
+Bear market 2022,"size, online",0.4,0.4066,0.4182,0.0182
+Bear market 2022,"threshold, static",0.45,0.6434,0.607,0.157
+Bear market 2022,"threshold, online",0.45,0.4273,0.4578,0.0078
+Bear market 2022,"size, static",0.45,0.686,0.6675,0.2175
+Bear market 2022,"size, online",0.45,0.4574,0.4705,0.0205
+Bear market 2022,"threshold, static",0.5,0.7301,0.709,0.209
+Bear market 2022,"threshold, online",0.5,0.4975,0.5118,0.0118
+Bear market 2022,"size, static",0.5,0.763,0.7424,0.2424
+Bear market 2022,"size, online",0.5,0.5083,0.5228,0.0228
+Bear market 2022,"threshold, static",0.55,0.8725,0.8707,0.3207
+Bear market 2022,"threshold, online",0.55,0.5428,0.5625,0.0125
+Bear market 2022,"size, static",0.55,0.84,0.8173,0.2673
+Bear market 2022,"size, online",0.55,0.5592,0.5751,0.0251
+Bear market 2022,"threshold, static",0.6,0.8795,0.8774,0.2774
+Bear market 2022,"threshold, online",0.6,0.5951,0.607,0.007
+Bear market 2022,"size, static",0.6,0.917,0.8922,0.2922
+Bear market 2022,"size, online",0.6,0.6078,0.6228,0.0228
+Bear market 2022,"threshold, static",0.65,0.999,0.9712,0.3212
+Bear market 2022,"threshold, online",0.65,0.6703,0.6597,0.0097
+Bear market 2022,"size, static",0.65,0.994,0.9671,0.3171
+Bear market 2022,"size, online",0.65,0.6559,0.6682,0.0182
+Bear market 2022,"threshold, static",0.7,1.0,0.973,0.273
+Bear market 2022,"threshold, online",0.7,0.7356,0.7075,0.0075
+Bear market 2022,"size, static",0.7,1.0,0.973,0.273
+Bear market 2022,"size, online",0.7,0.6989,0.7074,0.0074
+Bear market 2022,"threshold, static",0.75,1.0,0.973,0.223
+Bear market 2022,"threshold, online",0.75,0.8103,0.7556,0.0056
+Bear market 2022,"size, static",0.75,1.0,0.973,0.223
+Bear market 2022,"size, online",0.75,0.7357,0.7404,-0.0096
+Bear market 2022,"threshold, static",0.8,1.0,0.973,0.173
+Bear market 2022,"threshold, online",0.8,0.8411,0.7998,-0.0002
+Bear market 2022,"size, static",0.8,1.0,0.973,0.173
+Bear market 2022,"size, online",0.8,0.7682,0.7692,-0.0308

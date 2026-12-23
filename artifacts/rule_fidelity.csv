@@ -1,0 +1,2 @@
+n_test,n_directional,rules_agree_with_signal,surrogate_rules,surrogate_fidelity_fit,surrogate_fidelity_test,rules_published,auc_published,rules_normalised,auc_normalised,acc_published,acc_normalised
+4796,3847,0.219,53,0.866,0.49,66,0.563,67,0.553,0.514,0.521

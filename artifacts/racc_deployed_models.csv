@@ -1,0 +1,4 @@
+scenario,n_test,auc,held_static,held_online,max_excess_static,max_excess_online,mean_abs_gap_online,risk_static@0.3,risk_online@0.3,cov_online@0.3
+Reference 2024-2026 (Table 13),4796,0.51,0.88,0.44,0.0333,0.0064,0.0031,0.0,0.2951,0.373
+COVID crash 2020,832,0.48,0.75,0.69,0.1537,0.0286,0.1021,0.0379,0.2853,0.395
+Bear market 2022,2008,0.482,0.56,0.25,0.3463,0.0357,0.0122,0.3619,0.3039,0.235

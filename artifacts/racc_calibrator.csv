@@ -1,0 +1,7 @@
+scenario,calibrator,ece,brier,distinct_scores,"max_excess threshold, static","max_excess threshold, online","max_excess size, online"
+Reference 2024-2026 (Table 13),isotonic,0.106,0.2565,15,0.2155,0.0091,0.005
+Reference 2024-2026 (Table 13),Platt,0.159,0.2779,968,0.1667,0.0106,0.0063
+COVID crash 2020,isotonic,0.276,0.3101,22,0.4822,0.0513,-0.0032
+COVID crash 2020,Platt,0.136,0.2664,984,0.4822,0.0583,-0.0032
+Bear market 2022,isotonic,0.167,0.2833,16,0.3663,0.0222,0.0276
+Bear market 2022,Platt,0.131,0.2649,984,0.3911,0.0248,0.0248
